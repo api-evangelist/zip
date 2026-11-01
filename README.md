@@ -1,4 +1,4 @@
-# Zip (zip)
+# Zip
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,52 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zip is an AI-powered procurement orchestration platform that provides a REST API for managing the full intake-to-pay lifecycle. The API enables developers to build custom integrations that extract, create, and update procurement data including intake requests, vendor onboarding, approval workflows, and contract management. Founded in 2020 and headquartered in San Francisco, Zip serves enterprise customers with a single front door for all corporate purchase requests, routing them through configurable approval chains before connecting to ERPs and financial systems. Authentication uses API keys via Basic Auth with separate sandbox and production environments. Zip also supports webhook callbacks for asynchronous event notifications when procurement workflows complete.
+Zip is an AI-powered procurement orchestration platform that provides a REST API for managing the full intake-to-pay lifecycle. The API enables developers to build custom integrations that extract, create, and update procurement data including intake requests, vendor onboarding, approval workflows, and contract management. Authentication is handled via API keys passed as Basic Auth credentials, with separate sandbox and production environments available. Zip's platform serves enterprise customers by creating a single front door for all corporate purchase requests and routing them through configurable approval chains before connecting to ERPs and financial systems. The API supports webhook callbacks for async event notifications when procurement workflows complete, enabling deep integration with existing enterprise toolchains.
 
-**APIs.json:** https://raw.githubusercontent.com/api-evangelist/zip/refs/heads/main/apis.yml
+**Areas:** Procurement · Spend Management · Intake to Pay · Approval Workflows · Vendor Management · Contract Management · Enterprise Software · Fintech
 
-**Naftiko:** https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=zip-api-evangelist&utm_content=repo
+## Zip on APIs.io
 
-## Tags
+Everything profiled for Zip is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zip/](https://apis.io/providers/zip/)** — or go straight to one of the APIs or properties below.
 
-Procurement, Spend Management, Intake to Pay, Approval Workflows, Vendor Management, Contract Management, Enterprise Software, FinTech
+### APIs (1)
 
-## APIs
+- [Zip Procurement API](https://apis.io/apis/zip/zip-procurement-api/) — The Zip Procurement API is a REST-based interface for automating and integrating enterprise procurement workflows. It provides endpoints for managing intake…
 
-| Name | Description |
-|------|-------------|
-| Zip Procurement API | REST API for automating enterprise procurement workflows including intake requests, approval routing, vendor onboarding, contract lifecycle management, and spend visibility |
+### Published properties
 
-## Plans / Rate Limits / FinOps
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-| Resource | Path |
-|----------|------|
-| Plans & Pricing | [plans/zip-plans-pricing.yml](plans/zip-plans-pricing.yml) |
-| Rate Limits | [rate-limits/zip-rate-limits.yml](rate-limits/zip-rate-limits.yml) |
-| FinOps | [finops/zip-finops.yml](finops/zip-finops.yml) |
+#### JSON-LD (1)
 
-## Timestamps
+Linked-data contexts for the provider's vocabulary.
 
-| Field | Value |
-|-------|-------|
-| Created | 2026-06-13 |
-| Modified | 2026-06-13 |
+- [Zip Context](https://apis.io/jsonld/zip/zip-context/)
 
-## Common
+#### Security (2)
 
-| Type | URL |
-|------|-----|
-| Website | https://zip.com |
-| Documentation | https://docs.ziphq.com |
-| GitHub Org | https://github.com/ziphq |
-| LinkedIn | https://www.linkedin.com/company/theziphq/ |
-| Blog | https://zip.com/blog |
-| Pricing | https://zip.com/contact |
-| Status Page | https://status.zip.com |
-| X | https://x.com/theziphq |
+Authentication, trust centre, and vulnerability disclosure.
 
-## Maintainers
+- [Zip Domain Security](https://apis.io/security/zip/zip-domain-security/)
+- [Zip Trust Center](https://apis.io/security/zip/zip-trust-center/)
 
-| Name | Email |
-|------|-------|
-| Kin Lane | kin@apievangelist.com |
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Zip Plans Pricing](https://apis.io/plans/zip/zip-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Zip Rate Limits](https://apis.io/rate-limits/zip/zip-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Zip Finops](https://apis.io/finops/zip/zip-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zip.com)
+- [Documentation](https://docs.ziphq.com)
+- [Pricing](https://zip.com/contact)
+- [Blog](https://zip.com/blog)
+- [Status](https://status.zip.com)
+
+## API Evangelist rating
+
+**Kin Score 26.9** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 38.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 23.7 |
+
+**Agent readiness 13.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zip/](https://apis.io/providers/zip/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zip: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zip/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
