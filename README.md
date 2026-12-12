@@ -117,24 +117,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://zip.com)
 - [Documentation](https://docs.ziphq.com)
+- [Getting started](https://zip.com/products/supplier-onboarding)
 - [Pricing](https://zip.com/contact)
 - [Blog](https://zip.com/blog)
+- [Compliance](https://zip.com/trust)
+- [Terms of service](https://zip.com/terms-of-use)
+- [Privacy policy](https://zip.com/trust/privacy)
 - [Status](https://status.zip.com)
 
 ## API Evangelist rating
 
-**Kin Score 26.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 38.7 |
+| Discoverability | 73.2 |
+| Contract quality | 46.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 23.7 |
+| Access clarity | 14.9 |
 
-**Agent readiness 13.6** — agent-aware
+**Agent readiness 13.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,8 +161,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zip/](https://apis.io/providers/zip/).
 
